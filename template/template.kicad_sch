@@ -2,8 +2,8 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid 2171060e-54e2-4ed3-bb17-07942471f3e6)
-	(paper "A4")
+	(uuid "2171060e-54e2-4ed3-bb17-07942471f3e6")
+	(paper "USLetter")
 	(lib_symbols)
 	(sheet_instances
 		(path "/"
